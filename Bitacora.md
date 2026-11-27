@@ -1,29 +1,48 @@
+Bitácora del Proyecto YoLo
 
-# Bitácora del Proyecto YoLo
+Información general
 
-**Materia:** Redes I y Software II  
-**Proyecto:** Robot YoLo  
-**Integrantes:** [Nombre del integrante 1] y [Nombre del integrante 2]  
-**Curso:** 5to 1era
+- Proyecto: YoLo - Robot con control web
+- Institución: Colegio CTP Olga B. de Arko
+- Materias: Redes I y Software II
+- Curso: 5to 1era
+- Integrantes: Mateo Gabriel Cajal y León Adrián Perez
+- Profesores: Nicolás Cussi
 
 ---
 
-## Clase 1 - Inicio del proyecto
+Registro de actividades
 
-**Actividades realizadas:**
-- Lectura de la consigna del trabajo final.
-- Análisis de las etapas del proyecto.
-- Creación del repositorio en GitHub.
+Etapa 1: Organización inicial
 
-**Problemas encontrados:**
-- Todavía no contamos con el robot ni con los archivos iniciales.
+Fecha: 27 de noviembre de 2026
 
-**Decisiones tomadas:**
-- Organizar las tareas entre los integrantes.
-- Preparar el repositorio y la documentación.
-- Esperar la entrega del kit y los archivos del profesor.
+Actividades realizadas:
 
-**Próximos pasos:**
-- Configurar el tablero de Trello.
-- Recibir el robot y la aplicación web.
-- Comenzar con la configuración de red.
+- Se creó el repositorio del proyecto en GitHub.
+- Se incorporó el archivo README.md con la presentación y descripción general del proyecto.
+- Se organizó el trabajo entre los integrantes.
+- Se estableció como objetivo desarrollar una aplicación web para controlar un robot con cámara.
+- Se definió inicialmente la utilización de una red Wi-Fi propia y comunicación mediante MQTT.
+
+Estado: Organización inicial completada.
+
+Etapa 2: Próximas actividades
+
+Actividades pendientes:
+
+- Incorporar los archivos originales proporcionados por los profesores.
+- Analizar el funcionamiento y los componentes del robot.
+- Diseñar la interfaz web.
+- Preparar el servidor y la comunicación MQTT.
+- Configurar la red Wi-Fi.
+- Integrar los controles y la cámara.
+- Realizar pruebas de funcionamiento.
+
+Estado: Pendiente.
+
+---
+
+Observaciones
+
+El desarrollo continuará a medida que se disponga de los archivos originales y los componentes físicos necesarios para realizar la integración y las pruebas.
