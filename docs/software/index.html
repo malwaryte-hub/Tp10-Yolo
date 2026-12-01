@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YoLo | Control de robot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <div class="brand"><div class="logo">◈</div><div><h1>YOLO</h1><p>Remote robotics interface</p></div></div>
+  <div class="status"><span class="dot"></span> SIN CONEXIÓN</div>
+</header>
+<section class="heading"><div class="eyebrow">Sistema de teleoperación · Demo</div><h2>Centro de control</h2><p>Panel de movimiento y monitoreo del robot YoLo.</p></section>
+<main class="layout">
+  <section class="card">
+    <div class="cardhead"><h3>◉ &nbsp; CÁMARA EN VIVO</h3><span class="tag">SIN SEÑAL</span></div>
+    <div class="camera">
+      <div class="scan"></div><span class="corner tl">YOLO / CAM-01</span><span class="corner tr">REC: --:--:--</span>
+      <div class="camcontent"><div class="camicon">▣</div><strong>ESPERANDO TRANSMISIÓN</strong><span>La cámara estará disponible cuando se conecte el robot.</span></div>
+      <span class="corner bl">VIDEO STREAM: OFFLINE</span><span class="corner br">16:9</span>
+    </div>
+    <div class="camerafoot"><span>FUENTE: CÁMARA DEL ROBOT</span><span>RESOLUCIÓN: --</span></div>
+  </section>
+  <section class="card">
+    <div class="cardhead"><h3>⌘ &nbsp; CONTROL DE MOVIMIENTO</h3><span class="tag">DEMO LOCAL</span></div>
+    <div class="controlbody">
+      <p class="controlhint">Probá los controles. En esta demostración los botones solo muestran el comando; todavía no envían órdenes al robot.</p>
+      <div class="pad">
+        <button class="move empty" aria-hidden="true" tabindex="-1"></button>
+        <button class="move" data-command="adelante" aria-label="Adelante">↑</button>
+        <button class="move empty" aria-hidden="true" tabindex="-1"></button>
+        <button class="move" data-command="izquierda" aria-label="Izquierda">←</button>
+        <button class="move" data-command="atras" aria-label="Atrás">↓</button>
+        <button class="move" data-command="derecha" aria-label="Derecha">→</button>
+      </div>
+      <button class="stop" id="stop">■ &nbsp; DETENER</button>
+      <div class="feedback" id="feedback" aria-live="polite">Sistema listo · Esperando una acción</div>
+    </div>
+  </section>
+</main>
+<section class="metrics">
+  <div class="metric"><small>Conexión</small><b style="color:var(--red)">Desconectado</b></div>
+  <div class="metric"><small>Dirección IP</small><b>Sin asignar</b></div>
+  <div class="metric"><small>Protocolo de control</small><b>HTTP / MQTT</b></div>
+</section>
+<div class="bottomnote"><strong>Modo demostración:</strong> esta es una maqueta visual para avanzar con el diseño. No controla motores ni transmite video. La conexión real se agregará cuando reciban el robot, el servidor y los datos de red del profesor.</div>
+</div>
+  <script src="script.js" defer></script>
+</body>
+</html>
