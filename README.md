@@ -121,7 +121,7 @@ Mediante el simulador de router del profesor se configuró una red de prueba.
 
 Se realizaron pruebas de conectividad con `ping` entre dos computadoras y el router. Todas finalizaron con cuatro paquetes recibidos y ninguna pérdida.
 
-Los detalles se encuentran en `docs/software/REDES.md`.
+Los detalles se encuentran en Los detalles se encuentran en `docs/software/Redes.md`.
 
 ## 8. Estado actual del proyecto
 
