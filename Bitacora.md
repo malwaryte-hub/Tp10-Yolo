@@ -46,3 +46,30 @@ Estado: Pendiente.
 Observaciones
 
 El desarrollo continuará a medida que se disponga de los archivos originales y los componentes físicos necesarios para realizar la integración y las pruebas.
+
+## Configuración y pruebas de red
+
+Se utilizó el simulador de router proporcionado por el profesor para configurar una red local destinada al proyecto YoLo.
+
+### Configuración realizada
+- SSID: YOLO-ROBOT.
+- Seguridad: WPA2-PSK.
+- Dirección del router: 192.168.0.1.
+- Máscara de subred: 255.255.255.0.
+- DHCP habilitado.
+- Rango DHCP: 192.168.0.100 a 192.168.0.199.
+
+### Dispositivos
+- PC principal: 192.168.0.100.
+- Segunda PC: 192.168.0.150.
+- Gateway: 192.168.0.1.
+
+### Pruebas realizadas
+Se ejecutaron comandos `ping` para comprobar la conectividad entre las computadoras y el router.
+
+Todas las pruebas finalizaron con 4 paquetes recibidos y 0 perdidos (0 % de pérdida).
+
+### Resultado
+Se comprobó la conectividad IP entre los dispositivos de la red simulada y el funcionamiento de la asignación de direcciones mediante DHCP.
+
+**Aclaración:** estas pruebas se realizaron en el simulador. No representan una conexión física comprobada con el robot YoLo.
