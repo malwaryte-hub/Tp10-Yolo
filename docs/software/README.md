@@ -1,34 +1,59 @@
-Software del Proyecto YoLo
+# Software del Proyecto YoLo
 
-Esta carpeta contiene los archivos necesarios para desarrollar el sistema de control web del robot YoLo.
+Esta carpeta contiene el software desarrollado para la demostración del sistema de control web del robot YoLo.
 
-Estructura
+## Estructura del proyecto
 
-Frontend
+### Frontend
 
-Contendrá la interfaz web que permitirá al usuario controlar el robot y visualizar la cámara.
+Contiene la interfaz web desarrollada con HTML, CSS y JavaScript.
 
-Backend
+Incluye:
+- Panel de control.
+- Botones para avanzar, retroceder, girar y detener.
+- Visualización del estado del servidor.
+- Comunicación con el backend mediante solicitudes HTTP.
 
-Contendrá el servidor encargado de procesar las solicitudes y gestionar la comunicación con el robot.
+### Backend
 
-Tecnologías previstas
+Contiene el servidor desarrollado con Node.js y Express.
 
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- HTTP
-- JSON
-- MQTT
+Sus funciones son:
+- Servir los archivos de la interfaz web.
+- Recibir solicitudes HTTP.
+- Procesar comandos enviados desde el frontend.
+- Validar los comandos recibidos.
+- Responder utilizando datos en formato JSON.
 
-Funcionalidades principales
+## Tecnologías utilizadas
 
-- Control de movimientos del robot.
-- Botón de detención.
-- Visualización de la cámara.
-- Comunicación entre la aplicación web y el robot.
+- HTML: estructura de la página.
+- CSS: diseño y estilos.
+- JavaScript: funcionamiento de la interfaz.
+- Node.js: entorno de ejecución del servidor.
+- Express: framework para gestionar las rutas HTTP.
+- HTTP: protocolo de comunicación entre frontend y backend.
+- JSON: formato utilizado para intercambiar datos.
+- MQTT: protocolo previsto para la futura comunicación con el robot.
 
-Estado del desarrollo
+## Funcionamiento de la demostración
 
-La estructura inicial se encuentra en preparación. La implementación comenzará una vez que se disponga de los archivos originales y la información técnica del robot.
+1. El usuario selecciona un botón de movimiento en la página web.
+2. JavaScript envía una solicitud al servidor mediante `fetch()`.
+3. La solicitud utiliza el método HTTP POST y contiene un comando en formato JSON.
+4. El servidor Express recibe y valida el comando.
+5. El servidor devuelve una respuesta en formato JSON.
+6. La interfaz muestra el resultado de la operación.
+
+## Pruebas realizadas
+
+- Se ejecutó el servidor localmente en el puerto 3000.
+- Se ingresó a la aplicación mediante `http://localhost:3000`.
+- Se verificó la comunicación entre frontend y backend.
+- Se comprobó la recepción de los comandos de movimiento y detención.
+
+## Estado actual
+
+El frontend y el backend funcionan en modo demostración local.
+
+**Importante:** los comandos recibidos no producen movimientos físicos del robot. Todavía no se configuró la comunicación MQTT ni se integraron
