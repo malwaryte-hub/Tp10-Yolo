@@ -11,7 +11,6 @@ Contiene la interfaz web desarrollada con HTML, CSS y JavaScript.
 Incluye:
 - Panel de control.
 - Botones para avanzar, retroceder, girar y detener.
-- Visualización del estado del servidor.
 - Comunicación con el backend mediante solicitudes HTTP.
 
 ### Backend
@@ -21,8 +20,7 @@ Contiene el servidor desarrollado con Node.js y Express.
 Sus funciones son:
 - Servir los archivos de la interfaz web.
 - Recibir solicitudes HTTP.
-- Procesar comandos enviados desde el frontend.
-- Validar los comandos recibidos.
+- Procesar y validar comandos enviados desde el frontend.
 - Responder utilizando datos en formato JSON.
 
 ## Tecnologías utilizadas
@@ -31,7 +29,7 @@ Sus funciones son:
 - CSS: diseño y estilos.
 - JavaScript: funcionamiento de la interfaz.
 - Node.js: entorno de ejecución del servidor.
-- Express: framework para gestionar las rutas HTTP.
+- Express: gestión de rutas HTTP.
 - HTTP: protocolo de comunicación entre frontend y backend.
 - JSON: formato utilizado para intercambiar datos.
 - MQTT: protocolo previsto para la futura comunicación con el robot.
@@ -51,9 +49,16 @@ Sus funciones son:
 - Se ingresó a la aplicación mediante `http://localhost:3000`.
 - Se verificó la comunicación entre frontend y backend.
 - Se comprobó la recepción de los comandos de movimiento y detención.
+- Se consultó el endpoint `GET /api/estado`.
 
 ## Estado actual
 
-El frontend y el backend funcionan en modo demostración local.
+El frontend y el backend funcionan correctamente en modo demostración local.
 
-**Importante:** los comandos recibidos no producen movimientos físicos del robot. Todavía no se configuró la comunicación MQTT ni se integraron
+**Pendiente de implementación:**
+- Configuración de un broker MQTT.
+- Comunicación entre el servidor y el robot.
+- Control físico de los motores.
+- Integración y transmisión de video de la cámara.
+
+Los comandos recibidos actualmente no producen movimientos físicos del robot ni se transmiten mediante MQTT.
