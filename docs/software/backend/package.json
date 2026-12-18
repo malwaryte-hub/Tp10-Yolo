@@ -1,0 +1,8 @@
+{
+  "name": "yolo-backend",
+  "version": "1.0.0",
+  "description": "Servidor de demostración para el proyecto YoLo",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2"}
+}
