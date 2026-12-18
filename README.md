@@ -65,10 +65,12 @@ Tp10-Yolo/
 ├── README.md
 ├── Bitacora.md
 └── docs/
+    ├── README.md
     └── software/
-        ├── README
-        ├── REDES.md
+        ├── README.md
+        ├── Redes.md
         ├── backend/
+        │   ├── README.md
         │   ├── package.json
         │   └── server.js
         └── frontend/
